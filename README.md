@@ -92,3 +92,7 @@ python3 verification/unified_pnt_math_sim_v1.py
 - `cpp/include/nibblx_pnt_core.hpp` — Header-only C++20 embedded core (`5/5` ASan/UBSan pass)
 - `deploy/Dockerfile`, `deploy/nibblx-pnt.service`, `deploy/sbom.cdx.json`, `.github/workflows/ci.yml`
 - `docs/NIBBLX_PNT_v2_Architecture_Blueprint.md` — Full `v2.0.1` system architecture & mathematical references
+
+## License
+
+Licensed under the **NIBBLX Source-Available Evaluation License v1.0** (`LicenseRef-NIBBLX-Evaluation-1.0`). See [`LICENSE`](LICENSE) for full terms.
