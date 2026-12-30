@@ -1,0 +1,26 @@
+name: nibblx-pnt CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust Zero-Warning Build & All-Modules Test (M01-M16)
+        run: |
+          RUSTFLAGS="-D warnings" cargo test --all-targets
+          RUSTFLAGS="-D warnings" cargo build --release
+          ./target/release/nibblx-pnt
+      - name: C++20 Embedded Core (ASan + UBSan)
+        run: |
+          g++ -std=c++20 -O2 -Wall -Wextra -Werror -fsanitize=address,undefined \
+            -Icpp/include cpp/tests/test_pnt_core.cpp -o /tmp/test_pnt_core
+          /tmp/test_pnt_core
+      - name: Python Physics & Adversarial Verification
+        run: |
+          python3 -m pip install --quiet numpy scipy
+          python3 verification/unified_pnt_math_sim_v2.py

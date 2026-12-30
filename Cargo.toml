@@ -1,0 +1,17 @@
+[package]
+name = "nibblx-pnt"
+version = "2.0.1"
+edition = "2021"
+description = "Non-optical, jamming-resilient unified PNT, passive C-UAS, and DDIL tactical navigation core (M01-M16)"
+license = "LicenseRef-NIBBLX-Evaluation-1.0"
+publish = false
+
+[dependencies]
+# Zero external dependencies by design (std-only deterministic build)
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

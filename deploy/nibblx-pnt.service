@@ -1,0 +1,19 @@
+[Unit]
+Description=NIBBLX Unified Non-Optical PNT & C-UAS Engine (v2.0.0)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nibblx
+Group=nibblx
+ExecStart=/usr/local/bin/nibblx-pnt
+Restart=always
+RestartSec=2
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+
+[Install]
+WantedBy=multi-user.target
