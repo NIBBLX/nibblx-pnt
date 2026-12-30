@@ -2,6 +2,8 @@
 
 [[https://github.com/NIBBLX/nibblx-pnt/actions/workflows/ci.yml/badge.svg]](https://github.com/NIBBLX/nibblx-pnt/actions/workflows/ci.yml)
 
+> **Full Technical Deck:** [NIBBLX-PNT v2.0.1 Complete Presentation (10-Slide PDF)](docs/NIBBLX_PNT_v2.0.1_Complete_Presentation.pdf) | [v2.0.1 Release Assets](https://github.com/NIBBLX/nibblx-pnt/releases/tag/v2.0.1)
+
 Non-optical, jamming-resilient unified Positioning, Navigation, Timing (PNT), passive Counter-UAS (C-UAS), and DDIL tactical navigation core (`M01–M16`).
 
 - **Zero external dependencies:** `std`-only Rust (`#![forbid(unsafe_code)]`) + header-only C++20 embedded core.
