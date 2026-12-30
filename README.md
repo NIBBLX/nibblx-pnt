@@ -1,6 +1,6 @@
 # nibblx-pnt v2.0.1
 
-[[https://github.com/NIBBLX/nibblx-pnt/actions/workflows/ci.yml/badge.svg]](https://github.com/NIBBLX/nibblx-pnt/actions/workflows/ci.yml)
+[[[https://github.com/NIBBLX/nibblx-pnt/actions/workflows/ci.yml/badge.svg]](https://github.com/NIBBLX/nibblx-pnt/actions/workflows/ci.yml)](https://github.com/NIBBLX/nibblx-pnt/actions/workflows/ci.yml)
 
 > **Full Technical Deck:** [NIBBLX-PNT v2.0.1 Complete Presentation (10-Slide PDF)](docs/NIBBLX_PNT_v2.0.1_Complete_Presentation.pdf) | [v2.0.1 Release Assets](https://github.com/NIBBLX/nibblx-pnt/releases/tag/v2.0.1)
 
